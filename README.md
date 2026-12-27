@@ -27,6 +27,8 @@ Para remover: `python kindle_claude.py uninstall` (ou `uninstall agy`, `uninstal
 
 **Windows:** na primeira vez que o `serve` rodar, o firewall vai perguntar. Libere para **redes privadas**.
 
+> **⚠️ Segurança:** o servidor não tem senha nem criptografia. Enquanto o `serve` estiver rodando, qualquer aparelho na mesma rede pode ver seus prompts, comandos e nomes de arquivos, inclusive os eventos crus em `/events.json`. Use só em redes de confiança, nunca em Wi-Fi público, e não exponha a porta 8765 na internet.
+
 ## Conferindo se está chegando
 
 - `http://localhost:8765/` mostra a prévia do painel no navegador.
@@ -47,3 +49,7 @@ Se o agy aparecer com nome ou ação estranhos, é porque o formato dos eventos 
 A prévia em `http://localhost:8765/` também é clicável, do mesmo jeito que no Kindle.
 
 O Kindle e o PC precisam estar no mesmo Wi-Fi.
+
+## Licença
+
+[MIT](LICENSE)
