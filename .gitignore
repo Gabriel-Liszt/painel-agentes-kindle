@@ -1,0 +1,9 @@
+# Gerados pelo "python kindle_claude.py install", com caminhos do PC local
+kindle_hook_agy.cmd
+agy-plugin/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
